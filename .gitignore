@@ -1,0 +1,26 @@
+# Private study materials
+private-study/
+
+# Internal reports
+reports/
+
+# Automation and publication queue
+automation/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary files
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
