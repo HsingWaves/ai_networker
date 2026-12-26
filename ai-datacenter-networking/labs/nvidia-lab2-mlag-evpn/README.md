@@ -25,8 +25,8 @@ NVIDIA Lab 2 models a classic **2-Spine / 4-Leaf Cumulus Linux 5.12.1 Clos fabri
 | :--- | :--- |
 | [architecture.md](./architecture.md) | System & fabric architecture, device inventory, control/data plane |
 | [topology.md](./topology.md) | Mermaid topology, link & interface mapping, IP/ASN plan |
-| `configuration-explained.md` *(Day 3)* | Line-by-line NVUE, BGP, MLAG, EVPN, Anycast GW breakdown |
-| `deployment-guide.md` *(Day 3)* | Sanitized lab bring-up procedure & dependencies |
+| [configuration-explained.md](./configuration-explained.md) | Line-by-line NVUE, BGP, MLAG, EVPN, Anycast GW breakdown |
+| [deployment-guide.md](./deployment-guide.md) | Sanitized lab bring-up procedure & dependencies |
 | `packet-walk.md` *(Day 4)* | End-to-end L2VNI ARP + east-west VXLAN packet walks |
 | `validation-plan.md` *(Day 4)* | Expected vs unverified command checks & acceptance matrix |
 | `failure-scenarios.md` *(Day 5)* | 12 failure scenarios (MLAG, LACP, BGP, EVPN, VXLAN, GW) |
