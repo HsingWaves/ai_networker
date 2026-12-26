@@ -1,26 +1,44 @@
-# Private study materials
+# Original course materials (STRICTLY NEVER PUBLISH)
+course/
+
+# Private study materials and full translations
 private-study/
 
-# Internal reports
+# Internal reports and inventories
 reports/
 
 # Automation and publication queue
 automation/
 
-# Python
+# Python environments & caches
 .venv/
+.venv-ocr/
 venv/
 __pycache__/
 *.pyc
+*.pyo
 
-# Credentials
+# Proprietary / binary source formats
+*.vep
+*.mp4
+*.mkv
+*.pdf
+*.docx
+*.pptx
+*.pcap
+*.pcapng
+
+# Credentials & secrets
 .env
 .env.*
 *.pem
 *.key
+*.pfx
+*.p12
 
-# Temporary files
+# Temporary & OS files
 *.log
 *.tmp
 Thumbs.db
 .DS_Store
+~$*
