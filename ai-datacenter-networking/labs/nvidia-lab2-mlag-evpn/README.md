@@ -29,8 +29,8 @@ NVIDIA Lab 2 models a classic **2-Spine / 4-Leaf Cumulus Linux 5.12.1 Clos fabri
 | [deployment-guide.md](./deployment-guide.md) | Sanitized lab bring-up procedure & dependencies |
 | [packet-walk.md](./packet-walk.md) | End-to-end L2VNI ARP + east-west VXLAN packet walks |
 | [validation-plan.md](./validation-plan.md) | Expected vs unverified command checks & acceptance matrix |
-| `failure-scenarios.md` *(Day 5)* | 12 failure scenarios (MLAG, LACP, BGP, EVPN, VXLAN, GW) |
-| `troubleshooting-guide.md` *(Day 5)* | Layered CLI troubleshooting runbook |
+| [failure-scenarios.md](./failure-scenarios.md) | 12 failure scenarios (MLAG, LACP, BGP, EVPN, VXLAN, GW) |
+| [troubleshooting-guide.md](./troubleshooting-guide.md) | Layered CLI troubleshooting runbook |
 | `design-decisions.md` *(Day 6)* | Trade-offs, MLAG vs no-MLAG, L2VNI vs L3VNI |
 | `interview-questions.md` *(Day 6)* | 32 progressive English interview Q&As |
 | `interview-story.md` *(Day 6)* | STAR-format engineering narrative |
