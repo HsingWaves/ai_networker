@@ -31,8 +31,8 @@ NVIDIA Lab 2 models a classic **2-Spine / 4-Leaf Cumulus Linux 5.12.1 Clos fabri
 | [validation-plan.md](./validation-plan.md) | Expected vs unverified command checks & acceptance matrix |
 | [failure-scenarios.md](./failure-scenarios.md) | 12 failure scenarios (MLAG, LACP, BGP, EVPN, VXLAN, GW) |
 | [troubleshooting-guide.md](./troubleshooting-guide.md) | Layered CLI troubleshooting runbook |
-| `design-decisions.md` *(Day 6)* | Trade-offs, MLAG vs no-MLAG, L2VNI vs L3VNI |
-| `interview-questions.md` *(Day 6)* | 32 progressive English interview Q&As |
-| `interview-story.md` *(Day 6)* | STAR-format engineering narrative |
-| `practical-exercises.md` *(Day 6)* | Hands-on break-fix & validation exercises |
-| `lessons-learned.md` *(Day 6)* | Key takeaways & personal practice checklist |
+| [design-decisions.md](./design-decisions.md) | Trade-offs, MLAG vs no-MLAG, L2VNI vs L3VNI |
+| [interview-questions.md](./interview-questions.md) | 32 progressive English interview Q&As |
+| [interview-story.md](./interview-story.md) | STAR-format engineering narrative |
+| [practical-exercises.md](./practical-exercises.md) | Hands-on break-fix & validation exercises |
+| [lessons-learned.md](./lessons-learned.md) | Key takeaways & personal practice checklist |
