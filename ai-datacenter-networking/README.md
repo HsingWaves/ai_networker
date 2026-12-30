@@ -4,14 +4,14 @@ Welcome! I am a **CCNP Enterprise-certified software engineer** transitioning in
 
 This public repository contains **original English technical documentation, Mermaid diagrams, and deep read-only analyses of Cumulus Linux 5.12.1 lab fabrics**. It contains **zero proprietary course files, slides, raw PDFs, videos, or credentials**.
 
-> **Progress**: Incremental 30-day technical publication series (Snapshot: Day 6 of 30).
+> **Progress**: Incremental 30-day technical publication series (Snapshot: Day 7 of 30).
 
 ---
 
 ## Primary Hands-On Fabric Analyses (NVIDIA Labs)
 
 - [NVIDIA Lab 2 — Cumulus Linux 5.12.1 MLAG & EVPN-VXLAN L2VNI](./labs/nvidia-lab2-mlag-evpn/README.md) (14 docs, 12 failure scenarios, 32 progressive Q&As)
-- NVIDIA Lab 3 — Cumulus Linux 5.12.1 No-MLAG Multi-VRF EVPN-VXLAN + ASA + NetQ *(Scheduled Day 7)* (14 docs, 12 failure scenarios, 32 progressive Q&As)
+- [NVIDIA Lab 3 — Cumulus Linux 5.12.1 No-MLAG Multi-VRF EVPN-VXLAN + ASA + NetQ](./labs/nvidia-lab3-nomlag-multi-vrf-evpn/README.md) (14 docs, 12 failure scenarios, 32 progressive Q&As)
 - Hypothesis-Driven Lab Technical Validation (H01–H10) *(Scheduled Day 11)*
 - Lab 2 vs. Lab 3 Configuration-Grounded Comparison *(Scheduled Day 11)*
 
