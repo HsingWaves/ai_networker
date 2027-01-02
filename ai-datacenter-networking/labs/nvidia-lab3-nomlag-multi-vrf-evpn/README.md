@@ -17,8 +17,8 @@ NVIDIA Lab 3 models a **no-MLAG multi-VRF EVPN-VXLAN fabric** on **Cumulus Linux
 | [deployment-guide.md](./deployment-guide.md) | Sanitized lab bring-up & dependency sequence |
 | [packet-walk.md](./packet-walk.md) | Symmetric IRB L3VNI & inter-VRF routing packet walks |
 | [validation-plan.md](./validation-plan.md) | Verification commands, NetQ checks & acceptance criteria |
-| `failure-scenarios.md` *(Day 10)* | 12 failure scenarios (multi-VRF, Symmetric IRB, border, NetQ) |
-| `troubleshooting-guide.md` *(Day 10)* | Layered troubleshooting runbook across underlay/EVPN/NetQ |
+| [failure-scenarios.md](./failure-scenarios.md) | 12 failure scenarios (multi-VRF, Symmetric IRB, border, NetQ) |
+| [troubleshooting-guide.md](./troubleshooting-guide.md) | Layered troubleshooting runbook across underlay/EVPN/NetQ |
 | `design-decisions.md` *(Day 11)* | No-MLAG vs MLAG, Symmetric vs Asymmetric IRB, border design |
 | `interview-questions.md` *(Day 11)* | 32 progressive English interview Q&As |
 | `interview-story.md` *(Day 11)* | STAR-format engineering narrative |
